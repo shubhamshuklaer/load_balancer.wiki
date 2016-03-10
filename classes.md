@@ -13,5 +13,5 @@ show wether the token is for solving or is it returing a result.
 * **Worker_client/Worker_serv** - will distribute a worker.
 * **Overview** - will collect log from all the hosts and show the transfer of
 tokens etc..!!
-* **Host_serv** - will announce the service, distribute the workers, produce the
-status etc. Get the tokens as well as send them.
+* **Host** - Use services like Token_serv/Token_Client,
+Worker_serv/Worker_client and balancer to act as the host. 
