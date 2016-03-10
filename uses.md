@@ -24,3 +24,5 @@ they can pool in their resourses to get the work done.
 same time, but instead computationally intensive then the central server will
 be wasting time just waiting for work, instead in our case each node will be
 contributing in the work.
+* No one node has to keep track of all nodes. If number of nodes are large then
+we will need a more powerful central server to keep track of all nodes.
