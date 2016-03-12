@@ -3,6 +3,7 @@
 * I am creating a virtual lab inside a lxc-container, so that its easily
 reporducible. I will just spin up that container on some other machine. Several
 instance of docker will run inside this container each with a different Ip.
+* [Run docker inside lxc](http://ashish1099.github.io/blog/2015/05/23/docker-inside-lxc/). We can even add what is to be added in /etc/lxc/default.conf to /var/lib/lxc/container_name/config. The first location will make it default. We can add specifically to a container.
 * `sudo lxc-create -t ubuntu -n load_balancer_lab -- -r trusty --mirror https://mirrors.kernel.org/ubuntu/`
 * [LXC Nat config](http://blog.gonzih.me/blog/2013/04/16/fast-lxc-configuration-on-laptop-with-netctl-nat/)
 * [nat vs host only vs bridged](http://superuser.com/questions/227505/what-is-the-difference-between-nat-bridged-host-only-networking)
@@ -27,3 +28,8 @@ systemctl in case of new systemd.
 * [Proxy setting in systemd](http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy)
 * `docker pull shubhamshuklaerssss/load_balancer`
 * `docker run shubhamshuklaerssss/load_balancer`
+* Error: Can't set task name /dev/mapper/docker-8:1-3691158-pool. Solution:
+dmsetup remove docker-8:1-3691158-pool. [Can't set task
+name](https://github.com/docker/docker/issues/4639)
+* Docker copy image from one machine to another.[Copy
+image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository)
