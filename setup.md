@@ -22,6 +22,8 @@ group too but you will need to type sudo everytime.
 need to use sudo service docker start/enable/status/restart etc. Instead of
 systemctl in case of new systemd.
 * [Proxy setting in upstart](https://michaelshadle.com/2013/10/10/docker-http-proxy-settings-in-upstart)
+* The upper link is not working instead edit /etc/default/docker
+* [Alternative to upper link](https://github.com/docker/docker/issues/9889)
 * [Proxy setting in systemd](http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy)
 * `docker pull shubhamshuklaerssss/load_balancer`
 * `docker run shubhamshuklaerssss/load_balancer`
