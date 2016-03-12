@@ -17,5 +17,11 @@ otherwise the environment variables of host will pass down to container.
 * (If you are not working as root)Create a group named docker and add yourself
 to that group. Log-out Log-in for group to take effect.  You can do without
 group too but you will need to type sudo everytime.
+* You need to do proxy settings for docker.
+* Ubuntu trusty uses upstart for services so for starting/enabling docker you
+need to use sudo service docker start/enable/status/restart etc. Instead of
+systemctl in case of new systemd.
+* [Proxy setting in upstart](https://michaelshadle.com/2013/10/10/docker-http-proxy-settings-in-upstart)
+* [Proxy setting in systemd](http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy)
 * `docker pull shubhamshuklaerssss/load_balancer`
 * `docker run shubhamshuklaerssss/load_balancer`
