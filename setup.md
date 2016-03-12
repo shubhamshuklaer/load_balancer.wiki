@@ -1,4 +1,8 @@
 ### Inside host system
+* [LXC Nat config](http://blog.gonzih.me/blog/2013/04/16/fast-lxc-configuration-on-laptop-with-netctl-nat/)
+* [nat vs host only vs bridged](http://superuser.com/questions/227505/what-is-the-difference-between-nat-bridged-host-only-networking)
+* Following the first link works but here is another one,
+    [Both bridged and nat example](https://bj0z.wordpress.com/2011/08/19/howto-build-a-base-lxc-container-in-ubuntu-11-04/)
 * Install lxc and docker
 * I am creating a virtual lab inside a lxc-container, so that its easily
 reporducible. I will just spin up that container on some other machine. Several
