@@ -32,7 +32,9 @@ systemctl in case of new systemd.
 * [Docker static ip](http://stackoverflow.com/questions/25529386/how-can-i-set-a-static-ip-address-in-a-docker-container)
 * Error: Can't set task name /dev/mapper/docker-8:1-3691158-pool. Solution:
 dmsetup remove docker-8:1-3691158-pool. [Can't set task
-name](https://github.com/docker/docker/issues/4639)
+name](https://github.com/docker/docker/issues/4639). If dmsetup remove fails
+saying device or resource busy try removing all other devices from `dmsetus ls`
+first before removing the mentioned device.
 * Docker copy image from one machine to another.[Copy
 image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository)
 * First docker container will have ip `172.17.0.1` and then the subsequent ones will be 2,3,4....
@@ -42,6 +44,9 @@ image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-fro
     option](http://stackoverflow.com/questions/23524976/capturing-output-of-python-script-run-inside-a-docker-container)
     * You can get the ip adders of next container by adding 1 to  ip address
     output by `docker run shubhamshuklaerssss/load_balancer ip addr`
+    * please note the format for entring neighbors it should be within single
+    quote and each ip must be in double quotes
+    * We can run commands directly from host machine using sudo lxc-attach -n container_name -- command
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i+1)"]'`
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i)"]'`
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/client.py --ip 172.17.0.(i)`
