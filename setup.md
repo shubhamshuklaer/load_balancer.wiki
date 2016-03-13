@@ -40,6 +40,8 @@ image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-fro
     * The -u in python command turns off python output buffering. Without that
     I was only getting the output when I ended the docker process.[-u
     option](http://stackoverflow.com/questions/23524976/capturing-output-of-python-script-run-inside-a-docker-container)
+    * You can get the ip adders of next container by adding 1 to  ip address
+    output by `docker run shubhamshuklaerssss/load_balancer ip addr`
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i+1)"]'`
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i)"]'`
     * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/client.py --ip 172.17.0.(i)`
