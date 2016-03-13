@@ -9,9 +9,10 @@ instance of docker will run inside this container each with a different Ip.
 * [nat vs host only vs bridged](http://superuser.com/questions/227505/what-is-the-difference-between-nat-bridged-host-only-networking)
 * Following the first link works but here is another one,
     [Both bridged and nat example](https://bj0z.wordpress.com/2011/08/19/howto-build-a-base-lxc-container-in-ubuntu-11-04/)
-* `sudo lxc-start --n load_balancer_lab`
+* `sudo lxc-start -n load_balancer_lab`
 * `sudo lxc-attach -n load_balancer_lab --clear-env`. --clear-env is important
 otherwise the environment variables of host will pass down to container.
+* `sudo lxc-stop -n load_balancer_lab`
 
 ### Inside the container
 * Install docker
@@ -34,3 +35,11 @@ dmsetup remove docker-8:1-3691158-pool. [Can't set task
 name](https://github.com/docker/docker/issues/4639)
 * Docker copy image from one machine to another.[Copy
 image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository)
+* First docker container will have ip `172.17.0.1` and then the subsequent ones will be 2,3,4....
+* Here `172.17.0.(i)` will be the ip of first of the 3 docker comands given below
+    * The -u in python command turns off python output buffering. Without that
+    I was only getting the output when I ended the docker process.[-u
+    option](http://stackoverflow.com/questions/23524976/capturing-output-of-python-script-run-inside-a-docker-container)
+    * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i+1)"]'`
+    * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/host.py --neighbors '["172.17.0.(i)"]'`
+    * `docker run -P shubhamshuklaerssss/load_balancer python -u load_balancer/client.py --ip 172.17.0.(i)`
