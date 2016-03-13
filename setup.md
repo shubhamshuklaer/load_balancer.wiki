@@ -28,6 +28,7 @@ systemctl in case of new systemd.
 * [Proxy setting in systemd](http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy)
 * `docker pull shubhamshuklaerssss/load_balancer`
 * `docker run shubhamshuklaerssss/load_balancer`
+* [Docker static ip](http://stackoverflow.com/questions/25529386/how-can-i-set-a-static-ip-address-in-a-docker-container)
 * Error: Can't set task name /dev/mapper/docker-8:1-3691158-pool. Solution:
 dmsetup remove docker-8:1-3691158-pool. [Can't set task
 name](https://github.com/docker/docker/issues/4639)
