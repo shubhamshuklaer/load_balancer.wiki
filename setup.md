@@ -31,10 +31,10 @@ systemctl in case of new systemd.
 * `docker run shubhamshuklaerssss/load_balancer`
 * [Docker static ip](http://stackoverflow.com/questions/25529386/how-can-i-set-a-static-ip-address-in-a-docker-container)
 * Error: Can't set task name /dev/mapper/docker-8:1-3691158-pool. Solution:
-dmsetup remove docker-8:1-3691158-pool. [Can't set task
+`dmsetup remove docker-8:1-3691158-pool`. [Can't set task
 name](https://github.com/docker/docker/issues/4639). If dmsetup remove fails
 saying device or resource busy try removing all other devices from `dmsetus ls`
-first before removing the mentioned device.
+first before removing the mentioned device. You can also use `dmsetup remove_all`.
 * Docker copy image from one machine to another.[Copy
 image](http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository)
 * First docker container will have ip `172.17.0.1` and then the subsequent ones will be 2,3,4....
