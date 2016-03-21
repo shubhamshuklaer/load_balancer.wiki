@@ -1,3 +1,9 @@
+### docker build proxy error
+* `docker build --build-arg=https_proxy=https://user:pass@172.17.0.1:8888 -t shubhamshuklaerssss/load_balancer` .
+* the `pip install twisted` didn't worked with `http_proxy`, it needed `https_prxy`.
+* Note that `172.17.0.1` is the ip assigned to host on the docker interface (`172.17.0.1/24`)
+* You will need to run you proxy on `0.0.0.0` interface, docker won't be able to use if it runs on `127.0.0.1` interface.
+
 ### Inside host system
 * Install lxc
 * I am creating a virtual lab inside a lxc-container, so that its easily
