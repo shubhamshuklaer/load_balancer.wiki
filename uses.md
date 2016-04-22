@@ -26,3 +26,5 @@ be wasting time just waiting for work, instead in our case each node will be
 contributing in the work.
 * No one node has to keep track of all nodes. If number of nodes are large then
 we will need a more powerful central server to keep track of all nodes.
+* Can essentially be used as botnet. For eg cracking passwords/hashes,running
+several different algorithms on the same data.
