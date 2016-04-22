@@ -28,3 +28,8 @@ contributing in the work.
 we will need a more powerful central server to keep track of all nodes.
 * Can essentially be used as botnet. For eg cracking passwords/hashes,running
 several different algorithms on the same data.
+* Scalability of a centralized system is not good. In distributed system we can
+just add extra nodes. But in centralized system we will have to change the
+architecture if the current capacity of central controller is exceeded. We
+might have to add hirarchies etc. We have to change the setup configureations
+etc.
